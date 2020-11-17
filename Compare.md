@@ -1,6 +1,6 @@
 # Compare
 
-There are table definitions which are internally stored in yaml file. Which look like this.
+There are table definitions which are internally stored in yaml file that looks like this:
 
 ```yaml
 - name: integer_field
@@ -24,7 +24,7 @@ This command loads these files and compares this table definitions in several di
 
 ## Column
 
-If you want to find what columns are in Fifa 16 and Fifa 21. You can use this command.
+If you want to find what columns of table "leagues" are in "fifa16" and "fifa21". You can use this command.
 
 ```terminal
 dbmaster compare --from fifa16 --to fifa21 --table leagues --mode column
@@ -51,7 +51,7 @@ Output
 
 ## Default
 
-If you want to find what are default values for each column in Fifa 16 and Fifa 21. You can use this command.
+If you want to find what are default values for each column of table "leagues" in "fifa16" and "fifa21". You can use this command.
 
 ```terminal
 dbmaster compare --from fifa16 --to fifa21 --table leagues --mode default
@@ -77,7 +77,7 @@ Output
 
 ## Order
 
-If you want to find the order in Fifa 16 and Fifa 21 is the same. You can use this command.
+If you want to find the order of table "leagues" in "fifa16" and "fifa21" is the same. You can use this command.
 
 ```terminal
 dbmaster compare --from fifa16 --to fifa21 --table leagues --mode order
@@ -103,7 +103,7 @@ Output
 
 ## Range
 
-If you want to find what are ranges for each integer column in Fifa 16 and Fifa 21. You can use this command.
+If you want to find what are ranges for each integer column of table "leagues" in "fifa16" and "fifa21". You can use this command.
 
 ```terminal
 dbmaster compare --from fifa16 --to fifa21 --table leagues --mode range
@@ -128,3 +128,27 @@ Output
 ```
 
 ## Type
+
+If you want to find what are default values for each column of table "leagues" in "fifa16" and "fifa21". You can use this command.
+
+```terminal
+dbmaster compare --from fifa16 --to fifa21 --table leagues --mode type
+```
+Output
+```terminal
+┌────────────────────────────────┬───────────┬──────────┬───────┐
+│            (index)             │  fifa16   │  fifa21  │ diff  │
+├────────────────────────────────┼───────────┼──────────┼───────┤
+│           countryid            │   'int'   │  'int'   │ false │
+│        isbannerenabled         │ undefined │  'int'   │ true  │
+│ iscompetitioncrowdcardsenabled │ undefined │  'int'   │ true  │
+│  iscompetitionpoleflagenabled  │ undefined │  'int'   │ true  │
+│   iscompetitionscarfenabled    │ undefined │  'int'   │ true  │
+│     iswithintransferwindow     │   'int'   │  'int'   │ false │
+│            leagueid            │   'int'   │  'int'   │ false │
+│           leaguename           │ 'string'  │ 'string' │ false │
+│        leaguetimeslice         │   'int'   │  'int'   │ false │
+│           leaguetype           │ undefined │  'int'   │ true  │
+│             level              │   'int'   │  'int'   │ false │
+└────────────────────────────────┴───────────┴──────────┴───────┘
+```
