@@ -77,6 +77,30 @@ Output
 
 ## Order
 
+If you want to find the order in Fifa 16 and Fifa 21 is the same. You can use this command.
+
+```terminal
+dbmaster compare --from fifa16 --to fifa21 --table leagues --mode order
+```
+Output
+```terminal
+┌────────────────────────────────┬───────────┬────────┬───────┐
+│            (index)             │  fifa16   │ fifa21 │ diff  │
+├────────────────────────────────┼───────────┼────────┼───────┤
+│           countryid            │     0     │   0    │ false │
+│        isbannerenabled         │ undefined │   5    │ true  │
+│ iscompetitioncrowdcardsenabled │ undefined │   8    │ true  │
+│  iscompetitionpoleflagenabled  │ undefined │   7    │ true  │
+│   iscompetitionscarfenabled    │ undefined │   4    │ true  │
+│     iswithintransferwindow     │     5     │   10   │ true  │
+│            leagueid            │     3     │   6    │ true  │
+│           leaguename           │     1     │   1    │ false │
+│        leaguetimeslice         │     4     │   9    │ true  │
+│           leaguetype           │ undefined │   2    │ true  │
+│             level              │     2     │   3    │ true  │
+└────────────────────────────────┴───────────┴────────┴───────┘
+```
+
 ## Range
 
 ## Type
