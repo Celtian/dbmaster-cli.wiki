@@ -10,7 +10,7 @@ dbmaster convert --config 'C:\Users\username\Desktop\config.yml'
 
 ## Config file
 
-Config file looks should like here at this moment.
+Config file looks should like here at this moment:
 
 ```yaml
 input:
