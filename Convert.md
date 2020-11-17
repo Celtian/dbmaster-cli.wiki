@@ -1,6 +1,16 @@
 # Convert
 
+## Run command
+
+Just type path to config file.
+
+```terminal
+dbmaster convert --config 'C:\Users\username\Desktop\config.yml'
+```
+
 ## Config file
+
+Config file looks should like here at this moment.
 
 ```yaml
 input:
