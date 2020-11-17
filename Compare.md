@@ -51,6 +51,30 @@ Output
 
 ## Default
 
+If you want to find what are default values for each column in Fifa 16 and Fifa 21. You can use this command.
+
+```terminal
+dbmaster compare --from fifa16 --to fifa21 --table leagues --mode default
+```
+Output
+```terminal
+┌────────────────────────────────┬───────────┬────────┬───────┐
+│            (index)             │  fifa16   │ fifa21 │ diff  │
+├────────────────────────────────┼───────────┼────────┼───────┤
+│           countryid            │     1     │   1    │ false │
+│        isbannerenabled         │ undefined │   1    │ true  │
+│ iscompetitioncrowdcardsenabled │ undefined │   2    │ true  │
+│  iscompetitionpoleflagenabled  │ undefined │   0    │ true  │
+│   iscompetitionscarfenabled    │ undefined │   0    │ true  │
+│     iswithintransferwindow     │     0     │   0    │ false │
+│            leagueid            │     1     │   1    │ false │
+│           leaguename           │    ''     │   ''   │ false │
+│        leaguetimeslice         │     0     │   0    │ false │
+│           leaguetype           │ undefined │   0    │ true  │
+│             level              │     1     │   1    │ false │
+└────────────────────────────────┴───────────┴────────┴───────┘
+```
+
 ## Order
 
 ## Range
