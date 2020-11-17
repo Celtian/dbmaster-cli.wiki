@@ -1,5 +1,7 @@
 # Compare
 
+There are table definitions which are internally stored in yaml file. Which look like this.
+
 ```yaml
 - name: integer_field
   order: 0
@@ -20,26 +22,29 @@
 
 ## Column
 
+If you want to find what columns are in Fifa 16 and Fifa 21. You can use this command.
+
 ```terminal
 dbmaster compare --from fifa16 --to fifa21 --table leagues --mode column
 ```
+Output
 
 ```terminal
-┌────────────────────────────────┬───────────┬────────┬───────┐
-│            (index)             │  fifa16   │ fifa21 │ diff  │
-├────────────────────────────────┼───────────┼────────┼───────┤
-│           countryid            │     0     │   0    │ false │
-│        isbannerenabled         │ undefined │   5    │ true  │
-│ iscompetitioncrowdcardsenabled │ undefined │   8    │ true  │
-│  iscompetitionpoleflagenabled  │ undefined │   7    │ true  │
-│   iscompetitionscarfenabled    │ undefined │   4    │ true  │
-│     iswithintransferwindow     │     5     │   10   │ true  │
-│            leagueid            │     3     │   6    │ true  │
-│           leaguename           │     1     │   1    │ false │
-│        leaguetimeslice         │     4     │   9    │ true  │
-│           leaguetype           │ undefined │   2    │ true  │
-│             level              │     2     │   3    │ true  │
-└────────────────────────────────┴───────────┴────────┴───────┘
+┌────────────────────────────────┬────────┬────────┐
+│            (index)             │ fifa16 │ fifa21 │
+├────────────────────────────────┼────────┼────────┤
+│           countryid            │  true  │  true  │
+│        isbannerenabled         │ false  │  true  │
+│ iscompetitioncrowdcardsenabled │ false  │  true  │
+│  iscompetitionpoleflagenabled  │ false  │  true  │
+│   iscompetitionscarfenabled    │ false  │  true  │
+│     iswithintransferwindow     │  true  │  true  │
+│            leagueid            │  true  │  true  │
+│           leaguename           │  true  │  true  │
+│        leaguetimeslice         │  true  │  true  │
+│           leaguetype           │ false  │  true  │
+│             level              │  true  │  true  │
+└────────────────────────────────┴────────┴────────┘
 ```
 
 ## Default
