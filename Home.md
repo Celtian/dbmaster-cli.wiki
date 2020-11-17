@@ -11,6 +11,6 @@
 
 Check more details in other sections
 
-[Convert](https://github.com/Celtian/dbmaster-cli/wiki/Convert)
-[Compare](https://github.com/Celtian/dbmaster-cli/wiki/Compare)
+- [Convert](https://github.com/Celtian/dbmaster-cli/wiki/Convert)
+- [Compare](https://github.com/Celtian/dbmaster-cli/wiki/Compare)
 
