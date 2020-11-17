@@ -26,3 +26,5 @@ output:
   folder: 'C:\Users\username\Desktop\fifa16'
   format: csv # csv or json
 ```
+
+It means load files in folder "C:\Users\username\Desktop\fifa21" and extend contracts if expired and then convert them into "fifa16" structure and if needed append default values. "If needed" means new column or invalid range. Then save new files into "C:\Users\username\Desktop\fifa16".
