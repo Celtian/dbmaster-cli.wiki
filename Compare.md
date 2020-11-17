@@ -20,6 +20,8 @@ There are table definitions which are internally stored in yaml file. Which look
   default: 'default text'
 ```
 
+This command loads these files and compares this table definitions in several different points of view.
+
 ## Column
 
 If you want to find what columns are in Fifa 16 and Fifa 21. You can use this command.
