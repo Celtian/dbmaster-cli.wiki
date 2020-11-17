@@ -103,4 +103,28 @@ Output
 
 ## Range
 
+If you want to find what are ranges for each integer column in Fifa 16 and Fifa 21. You can use this command.
+
+```terminal
+dbmaster compare --from fifa16 --to fifa21 --table leagues --mode range
+```
+Output
+```terminal
+┌────────────────────────────────┬───────────────────────┬───────────────────────┬───────┐
+│            (index)             │        fifa16         │        fifa21         │ diff  │
+├────────────────────────────────┼───────────────────────┼───────────────────────┼───────┤
+│           countryid            │ { min: 0, max: 255 }  │ { min: 0, max: 255 }  │ false │
+│        isbannerenabled         │       undefined       │  { min: 0, max: 2 }   │ true  │
+│ iscompetitioncrowdcardsenabled │       undefined       │  { min: 0, max: 2 }   │ true  │
+│  iscompetitionpoleflagenabled  │       undefined       │  { min: 0, max: 2 }   │ true  │
+│   iscompetitionscarfenabled    │       undefined       │  { min: 0, max: 2 }   │ true  │
+│     iswithintransferwindow     │  { min: 0, max: 1 }   │  { min: 0, max: 1 }   │ false │
+│            leagueid            │ { min: 1, max: 3000 } │ { min: 1, max: 4000 } │ false │
+│           leaguename           │       undefined       │       undefined       │ false │
+│        leaguetimeslice         │  { min: 0, max: 35 }  │  { min: 0, max: 35 }  │ false │
+│           leaguetype           │       undefined       │  { min: 0, max: 31 }  │ true  │
+│             level              │  { min: 1, max: 7 }   │ { min: 1, max: 4000 } │ false │
+└────────────────────────────────┴───────────────────────┴───────────────────────┴───────┘
+```
+
 ## Type
