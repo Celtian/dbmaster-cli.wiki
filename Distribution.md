@@ -18,6 +18,7 @@ dbmaster distribution  --path 'C:\Users\username\Desktop\fifa16' --fifa fifa16 -
 │ iswithintransferwindow │       false       │      0       │            1            │     25     │                0                 │     17      │        undefined         │ undefined  │
 └────────────────────────┴───────────────────┴──────────────┴─────────────────────────┴────────────┴──────────────────────────────────┴─────────────┴──────────────────────────┴────────────┘
 ```
+## Distribution of specific column
 
 ```terminal
 dbmaster distribution  --path 'C:\Users\username\Desktop\fifa16' --fifa fifa16 --table leagues --column leaguetimeslice
