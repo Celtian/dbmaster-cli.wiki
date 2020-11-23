@@ -24,9 +24,9 @@ This command loads these files and compares this table definitions in several di
 
 ## Arguments
 
-- [from](#supported-versions-of-fifa-soccer)
-- [to](#supported-versions-of-fifa-soccer)
-- [table](#supported-tables)
+- from - source version of FIFA
+- to - target version of FIFA
+- table - selected table
 - mode
   - column - Is the column present?
   - default - What is the default value of the column?
