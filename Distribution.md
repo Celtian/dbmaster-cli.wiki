@@ -4,10 +4,12 @@ This command can be used in two different ways.
 
 ### Distribution in the table
 
+If you want to know distribution of 3 most frequent values in the table "leagues", you can use this command.
+
 ```terminal
 dbmaster distribution  --path 'C:\Users\username\Desktop\fifa16' --fifa fifa16 --table leagues
 ```
-
+Output
 ```terminal
 ┌────────────────────────┬───────────────────┬──────────────┬─────────────────────────┬────────────┬──────────────────────────────────┬─────────────┬──────────────────────────┬────────────┐
 │        (index)         │ mostFreqIsDefault │ defaultValue │       firstValue        │ firstCount │           secondValue            │ secondCount │        thirdValue        │ thirdCount │
@@ -22,10 +24,12 @@ dbmaster distribution  --path 'C:\Users\username\Desktop\fifa16' --fifa fifa16 -
 ```
 ### Distribution of specific column
 
+If you want to kno distribution of values in column "leaguetimeslice" in table "league", you can use this command.
+
 ```terminal
 dbmaster distribution  --path 'C:\Users\username\Desktop\fifa16' --fifa fifa16 --table leagues --column leaguetimeslice
 ```
-
+Output
 ```terminal
 ┌─────────┬───────┬───────┐
 │ (index) │ value │ count │
