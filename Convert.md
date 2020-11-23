@@ -1,16 +1,10 @@
-# Convert
+## Arguments
 
-## Run command
-
-Just type path to config file.
-
-```terminal
-dbmaster convert --config 'C:\Users\username\Desktop\config.yml'
-```
+- config - pat to config file in yaml format
 
 ## Config file
 
-Config file looks should like here at this moment:
+Config file looks should like here at this moment.
 
 ```yaml
 input:
@@ -28,3 +22,13 @@ output:
 ```
 
 It means load files in folder "C:\Users\username\Desktop\fifa21" and extend contracts if expired and then convert them into "fifa16" structure and if needed append default values. "If needed" means new column or invalid range. Then save new files into "C:\Users\username\Desktop\fifa16".
+
+I recommend to use some yaml linter before you try to use.
+
+## Example
+
+Just type path to config file.
+
+```terminal
+dbmaster convert --config 'C:\Users\username\Desktop\config.yml'
+```
