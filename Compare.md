@@ -1,4 +1,4 @@
-# Compare
+## Introduction
 
 There are table definitions which are internally stored in yaml file that looks like this:
 
@@ -22,7 +22,23 @@ There are table definitions which are internally stored in yaml file that looks 
 
 This command loads these files and compares this table definitions in several different points of view.
 
-## Column
+## Arguments
+
+- [from](#supported-versions-of-fifa-soccer)
+- [to](#supported-versions-of-fifa-soccer)
+- [table](#supported-tables)
+- mode
+  - column - Is the column present?
+  - default - What is the default value of the column?
+  - order - What is the correct order of the column?
+  - range - What is the range of the integer column?
+  - type - What is the correct datatype of the column?
+
+## Examples
+
+There are currentely different examples in this section.  
+
+### Column
 
 If you want to find what columns of table "leagues" are in "fifa16" and "fifa21". You can use this command.
 
@@ -49,7 +65,7 @@ Output
 └────────────────────────────────┴────────┴────────┘
 ```
 
-## Default
+### Default
 
 If you want to find what are default values for each column of table "leagues" in "fifa16" and "fifa21". You can use this command.
 
@@ -75,7 +91,7 @@ Output
 └────────────────────────────────┴───────────┴────────┴───────┘
 ```
 
-## Order
+### Order
 
 If you want to find the order of table "leagues" in "fifa16" and "fifa21" is the same. You can use this command.
 
@@ -101,7 +117,7 @@ Output
 └────────────────────────────────┴───────────┴────────┴───────┘
 ```
 
-## Range
+### Range
 
 If you want to find what are ranges for each integer column of table "leagues" in "fifa16" and "fifa21". You can use this command.
 
@@ -127,7 +143,7 @@ Output
 └────────────────────────────────┴───────────────────────┴───────────────────────┴───────┘
 ```
 
-## Type
+### Type
 
 If you want to find what are default values for each column of table "leagues" in "fifa16" and "fifa21". You can use this command.
 
