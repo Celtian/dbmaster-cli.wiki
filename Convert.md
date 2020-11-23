@@ -1,6 +1,10 @@
+## Introduction
+
+This command is (or i hope it will be) probably the main feature of this command line tool. I am planning to add more and more fetures in this command.
+
 ## Arguments
 
-- config - pat to config file in yaml format
+- config - path to config file in yaml format
 
 ## Config file
 
