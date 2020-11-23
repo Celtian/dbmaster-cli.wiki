@@ -1,3 +1,10 @@
+## Arguments
+
+- path - path to folder with tables exported from dbmaster
+- fifa - version of FIFA for that tables
+- table - selected table
+- column - selected column
+
 ## Examples
 
 This command can be used in two different ways.
