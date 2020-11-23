@@ -1,3 +1,7 @@
+## Introduction
+
+This command is useful when you want to discover what data do you have in your tables. I mean what values are most or least frequent in specific column in the table.
+
 ## Arguments
 
 - path - path to folder with tables exported from dbmaster
