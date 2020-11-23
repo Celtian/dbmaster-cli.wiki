@@ -8,8 +8,8 @@ Before you want to convert FIFA, you have to reduce "playernames" and "dcplayern
 - input - input folder with tables
 - output - output folder (different than input)
 - mode
- - minimize
- - remove-unused
+  - minimize
+  - remove-unused
 
 ## Examples
 
@@ -36,7 +36,11 @@ This table shows you minimal and maximal values of ids before and after run this
 If you want to remove unused values in the tables "playernames" and "dcplayernames", run this command
 
 ```terminal
-dbmaster playername --fifa fifa21 --input 'C:\Users\username\Desktop\fifa21' -- output 'C:\Users\username\Desktop\fifa21_converted' --mode
+dbmaster playername 
+  --fifa fifa21 
+  --input 'C:\Users\username\Desktop\fifa21' 
+  --output 'C:\Users\username\Desktop\fifa21_converted' 
+  --mode remove-unused
 ```
 Output
 ```
