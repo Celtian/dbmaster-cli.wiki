@@ -4,7 +4,7 @@ This command is useful when you want to discover what data do you have in your t
 
 ## Arguments
 
-- path - path to folder with tables exported from dbmaster
+- input - path to folder with tables exported from dbmaster
 - fifa - version of FIFA for that tables
 - table - selected table
 - column - selected column
@@ -18,7 +18,10 @@ This command can be used in two different ways.
 If you want to know distribution of 3 most frequent values in the table "leagues", you can use this command.
 
 ```terminal
-dbmaster distribution  --path 'C:\Users\username\Desktop\fifa16' --fifa fifa16 --table leagues
+dbmaster distribution 
+  --input 'C:\Users\username\Desktop\fifa16' 
+  --fifa fifa16 
+  --table leagues
 ```
 Output
 ```terminal
@@ -38,7 +41,11 @@ Output
 If you want to kno distribution of values in column "leaguetimeslice" in table "league", you can use this command.
 
 ```terminal
-dbmaster distribution  --path 'C:\Users\username\Desktop\fifa16' --fifa fifa16 --table leagues --column leaguetimeslice
+dbmaster distribution 
+  --input 'C:\Users\username\Desktop\fifa16' 
+  --fifa fifa16 
+  --table leagues 
+  --column leaguetimeslice
 ```
 Output
 ```terminal
