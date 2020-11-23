@@ -24,8 +24,8 @@ This command loads these files and compares this table definitions in several di
 
 ## Arguments
 
-- from - source version of FIFA
-- to - target version of FIFA
+- left - left column - version of FIFA
+- right - right column - version of FIFA
 - table - selected table
 - mode
   - column - Is the column present?
@@ -43,7 +43,7 @@ Input/output for each mode
 If you want to find what columns of table "leagues" are in "fifa16" and "fifa21". You can use this command.
 
 ```terminal
-dbmaster compare --from fifa16 --to fifa21 --table leagues --mode column
+dbmaster compare --left fifa16 --right fifa21 --table leagues --mode column
 ```
 Output
 
@@ -70,7 +70,7 @@ Output
 If you want to find what are default values for each column of table "leagues" in "fifa16" and "fifa21". You can use this command.
 
 ```terminal
-dbmaster compare --from fifa16 --to fifa21 --table leagues --mode default
+dbmaster compare --left fifa16 --right fifa21 --table leagues --mode default
 ```
 Output
 ```terminal
@@ -96,7 +96,7 @@ Output
 If you want to find the order of table "leagues" in "fifa16" and "fifa21" is the same. You can use this command.
 
 ```terminal
-dbmaster compare --from fifa16 --to fifa21 --table leagues --mode order
+dbmaster compare --left fifa16 --right fifa21 --table leagues --mode order
 ```
 Output
 ```terminal
@@ -122,7 +122,7 @@ Output
 If you want to find what are ranges for each integer column of table "leagues" in "fifa16" and "fifa21". You can use this command.
 
 ```terminal
-dbmaster compare --from fifa16 --to fifa21 --table leagues --mode range
+dbmaster compare --left fifa16 --right fifa21 --table leagues --mode range
 ```
 Output
 ```terminal
@@ -148,7 +148,7 @@ Output
 If you want to find what are default values for each column of table "leagues" in "fifa16" and "fifa21". You can use this command.
 
 ```terminal
-dbmaster compare --from fifa16 --to fifa21 --table leagues --mode type
+dbmaster compare --left fifa16 --right fifa21 --table leagues --mode type
 ```
 Output
 ```terminal
