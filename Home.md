@@ -14,4 +14,5 @@ Check more details in other sections
 - [Convert](https://github.com/Celtian/dbmaster-cli/wiki/Convert)
 - [Compare](https://github.com/Celtian/dbmaster-cli/wiki/Compare)
 - [Distribution](https://github.com/Celtian/dbmaster-cli/wiki/Distribution)
+- [Playername](https://github.com/Celtian/dbmaster-cli/wiki/Playername)
 
