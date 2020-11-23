@@ -36,7 +36,7 @@ This command loads these files and compares this table definitions in several di
 
 ## Examples
 
-There are currentely different examples in this section.  
+Input/output for each mode
 
 ### Column
 
