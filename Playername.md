@@ -18,7 +18,11 @@ Before you want to convert FIFA, you have to reduce "playernames" and "dcplayern
 If you want to remove "holes" (if there are some present) in playernames and "dcplayernames" table, run this command.
 
 ```terminal
-dbmaster playername --fifa fifa21 --input 'C:\Users\username\Desktop\fifa21' --output 'C:\Users\username\Desktop\fifa21_converted' --mode minimize
+dbmaster playername 
+  --fifa fifa21 
+  --input 'C:\Users\username\Desktop\fifa21' 
+  --output 'C:\Users\username\Desktop\fifa21_converted' 
+  --mode minimize
 ```
 Output
 ```terminal
